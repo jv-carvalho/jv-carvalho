@@ -5,6 +5,8 @@
 
 ![João Victor Carvalho's GitHub stats](https://github-readme-stats.vercel.app/api?username=jv-carvalho&show_icons=true&theme=tokyonight)
 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jv-carvalho&layout=compact)
+
 ## Tecnologias que eu uso no meu dia
 
 <div style="display: inline_block"><br/>
